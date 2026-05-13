@@ -7,3 +7,6 @@ This is a simple calculator project made using python.
 -Substraction
 -Multliplication
 -Division
+
+##Author
+Bhanu
